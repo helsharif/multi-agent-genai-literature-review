@@ -1,0 +1,66 @@
+name: dlai001
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+
+  # === Web Framework + API ===
+  - fastapi
+  - pydantic
+  - python-dotenv
+  - python-multipart
+  - requests
+  - sqlalchemy
+  - uvicorn
+  - ipywidgets
+  - jupyterlab
+
+  # Langchain
+  - langchain
+  - langchain-community
+  - langchain-openai
+  - langchain-google-genai
+  - litellm
+
+  # === Data Analysis / Display ===
+  - duckdb
+  - matplotlib
+  - plotly
+  - python-kaleido
+  - pandas
+  - seaborn
+  - tabulate
+  - tinydb
+  - jinja2
+  - psycopg2-binary
+  - scikit-learn
+  - pypandoc
+  - pandoc
+
+  # === NLP / Utilities ===
+  - markdown
+  - google-generativeai
+
+  # === pip-installed packages ===
+  - pip
+  - pip:
+      # Agent + LLM Tools
+      - aisuite==0.1.11
+      - anthropic
+      - docstring-parser
+      - mistralai
+      - openai
+      - qrcode
+      - tavily-python>=0.7.12
+      - textstat
+      - vertexai
+
+      # CrewAI framework (pip only)
+      - "crewai[tools]"
+
+      # Web / API (extras not available via conda)
+      - pydantic[email]
+
+      # Extras
+      - wikipedia
