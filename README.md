@@ -24,7 +24,7 @@ With the rapid growth of hydrology and water-resources research, manual synthesi
 - Decision-support products  
 
 **Goal:**  
-Design a multi-agent GenAI workflow that automates the repetitive components of literature review—**search, reading, analysis, and synthesis**—while preserving scientific rigor and citation transparency. :contentReference[oaicite:0]{index=0}
+Design a multi-agent GenAI workflow that automates the repetitive components of literature review—**search, reading, analysis, and synthesis**—while preserving scientific rigor and citation transparency. 
 
 ---
 
@@ -62,7 +62,7 @@ The system is built around a **three-agent CrewAI pipeline**, where each agent h
   - **PDF**
   - **Microsoft Word (DOCX)**  
 
-The system intentionally uses **multiple LLMs** (GPT for research/analysis, Gemini for writing) to diversify reasoning and reduce reliance on a single model. :contentReference[oaicite:1]{index=1}
+The system intentionally uses **multiple LLMs** (GPT for research/analysis, Gemini for writing) to diversify reasoning and reduce reliance on a single model. 
 
 ---
 
