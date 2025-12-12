@@ -70,16 +70,23 @@ The system intentionally uses **multiple LLMs** (GPT for research/analysis, Gemi
 
 <img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/f849a146-b434-404c-a8ff-f688d73a7334" />
 
-**High-level flow:**
+## 🔁 High-Level Workflow
 
-User Topic Input
-↓
-CrewAI Orchestrator
-↓
-Research Agent (Search & Metadata)
-↓
-Analysis Agent (Reading & Thematic Coding)
-↓
-Writer Agent (Synthesis & Scientific Writing)
-↓
-Markdown Review → PDF / DOCX
+1. **User Topic Input**  
+   A researcher provides a hydrology-focused research question or topic.
+
+2. **CrewAI Orchestrator**  
+   Manages task sequencing, context sharing, and agent coordination.
+
+3. **Research Agent**  
+   Searches peer-reviewed hydrology journals and extracts structured metadata and citations.
+
+4. **Analysis Agent**  
+   Performs deep reading, thematic coding, and cross-paper synthesis.
+
+5. **Writer Agent**  
+   Generates a publication-quality literature review with structured sections and citations.
+
+6. **Automated Export**  
+   Outputs clean Markdown, with optional PDF and DOCX generation.
+
